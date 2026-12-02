@@ -5,7 +5,6 @@ import java.util.Properties
 
 import com.singlestore.spark.JdbcHelpers.{getDDLConnProperties, getDMLConnProperties}
 import com.singlestore.spark.SQLGen.{SinglestoreVersion, VariableList}
-import org.apache.spark.scheduler.MaxNumConcurrentTasks
 import org.apache.spark.Partition
 import spray.json.DeserializationException
 import spray.json.DefaultJsonProtocol._
